@@ -1,0 +1,7 @@
+A small map
+
+The path ends at a bench.
+The bench faces a tree.
+Behind the tree, the path continues.
+
+There is no legend.
