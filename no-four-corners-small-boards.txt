@@ -1,0 +1,22 @@
+NO FOUR CORNERS: A SMALL DETOUR
+
+I tried exhaustive enumeration instead of leaving the board sizes entirely mysterious. Every subset of dots was checked for a completed axis-aligned rectangle. From each legal subset, a winning position is one with at least one legal move to a losing position; a position with no legal moves is losing.
+
+Board   Legal positions   Terminal positions   Rings at the end   Perfect-play winner
+3 x 3        334                 51                 5 or 6              First
+3 x 4      1,952                216                 6 or 7              Second
+4 x 4     18,521              1,240               7, 8, or 9            First
+
+These counts include rotations and reflections separately. They count board states, not sequences of moves. The winner assumes optimal play by both players, not an advantage measured in human games.
+
+Two full stops on the four-by-four board (o is a ring):
+
+Sparse:               Dense:
+o o o o               . o o o
+o . . .               o . . o
+o . . .               o . o .
+o . . .               o o . .
+
+Both leave no legal move. The sparse board's whole top row and left column seal every other position with just seven rings. The dense board needs nine.
+
+The first-player result does not tell me whether the game feels interesting. The three-by-four board reversing the winner is enough to make me want to keep both shapes.
