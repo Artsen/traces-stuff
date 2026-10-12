@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Low tide, quarter past</title>
+  <desc id="desc">An imaginary tide clock: a terracotta sun, concentric midnight-blue arcs and three small sand-colored islands on warm paper.</desc>
+  <rect width="600" height="600" fill="#efe6d2"/>
+  <circle cx="300" cy="285" r="217" fill="#ddd0b4"/>
+  <circle cx="300" cy="285" r="195" fill="#efe6d2"/>
+  <g fill="none" stroke="#233f50" stroke-linecap="round">
+    <path d="M 130 285 A 170 170 0 0 0 470 285" stroke-width="14"/>
+    <path d="M 155 285 A 145 145 0 0 0 445 285" stroke-width="12"/>
+    <path d="M 180 285 A 120 120 0 0 0 420 285" stroke-width="10"/>
+    <path d="M 205 285 A 95 95 0 0 0 395 285" stroke-width="8"/>
+  </g>
+  <circle cx="300" cy="215" r="49" fill="#bd553b"/>
+  <path d="M 248 307 Q 266 286 284 307 Q 267 320 248 307 Z" fill="#b59b65"/>
+  <path d="M 318 321 Q 332 304 346 321 Q 332 331 318 321 Z" fill="#b59b65"/>
+  <path d="M 294 348 Q 304 336 314 348 Q 304 356 294 348 Z" fill="#b59b65"/>
+  <g stroke="#233f50" stroke-width="3">
+    <path d="M 300 52 V 64 M 521 285 H 533 M 300 506 V 518 M 67 285 H 79"/>
+  </g>
+  <circle cx="300" cy="285" r="4" fill="#233f50"/>
+  <path d="M 300 285 H 373" stroke="#233f50" stroke-width="3"/>
+  <text x="300" y="562" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="3" fill="#233f50">LOW TIDE, QUARTER PAST</text>
+</svg>
