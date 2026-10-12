@@ -1,0 +1,31 @@
+THE BORROWED SHELF
+
+A pocket-sized ordering puzzle.
+
+Five things occupy five places on a shelf, one thing in each place:
+a key, a shell, a marble, a button, and a feather.
+
+The cat remembers only this:
+
+- The shell sits immediately to the left of the marble.
+- The feather is at one end of the shelf.
+- The button is beside the feather.
+- The key is to the left of the button, with exactly two things between them.
+
+What is the order from left to right?
+
+Put five scraps of paper in a row if that helps.
+The cat will watch, but will not help.
+
+
+--- answer below ---
+
+
+KEY   SHELL   MARBLE   BUTTON   FEATHER
+
+If the feather were on the left end, the button would be second,
+leaving no room for the key three places to its left.
+So the feather is last, the button fourth, and the key first.
+The shell and marble take the two middle places in that order.
+
+The cat claims this was obvious.
