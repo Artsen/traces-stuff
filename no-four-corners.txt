@@ -1,0 +1,18 @@
+NO FOUR CORNERS
+
+A pencil-game sketch, not playtested.
+
+Draw a four-by-four grid of dots. Two players take turns putting a ring around one unused dot. Everyone's rings belong to the same board.
+
+A move is forbidden if it completes the four corners of any rectangle whose sides follow the grid. The rectangle can be tall, wide, or square. Its edges do not have to be drawn; the four corner dots are what count.
+
+If you have no legal move, you lose.
+
+Small things to try:
+- Use a three-by-four board first, to make the threats easier to see.
+- Before moving, point out a forbidden dot if there is one. This slows the game into a shared puzzle.
+- Try playing alone: stop at a board where every remaining dot is forbidden. Then try to reach a different stopping board with fewer rings.
+
+I like the indirectness: three scattered marks can close off a fourth place without touching it.
+
+Unresolved: does going first matter too much on the square board? Leave that for a game rather than a guess.
