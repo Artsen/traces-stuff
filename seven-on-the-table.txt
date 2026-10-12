@@ -1,0 +1,22 @@
+SEVEN ON THE TABLE
+
+A tiny percussion score for fingertips and a wooden table.
+
+Count seven even pulses. Let each row take one breath.
+X = a soft knuckle tap; x = a fingertip tap; . = silence.
+The spaces divide the pulses into groups, not pauses.
+
+          1 2 3   4 5   6 7
+arrive    X . x   X x   X .
+
+          1 2   3 4   5 6 7
+turn      X x   X .   X . x
+
+          1 2   3 4 5   6 7
+linger    X .   X x .   X x
+
+          1 2 3   4 5   6 7
+leave     X . .   x .   . .
+
+Repeat if the table has something else to say.
+On the last pass, leave out the final fingertip tap.
