@@ -1,0 +1,36 @@
+A WEATHER CUBE
+a paper object with very local jurisdiction
+
+Draw six equal squares in the arrangement below and copy the pictures.
+This diagram shows the layout; draw your own square faces for folding.
+Cut around the outside edge, fold between faces, and tape the free edges
+together. Keep the labels on the outside.
+
+            +-----------+
+            |   \ | /   |
+            |    ( )    |
+            |   / | \   |
+            |    SUN    |
++-----------+-----------+-----------+
+|   .--.    |   .--.    |   ~~~>    |
+| _(    )_  | _(    )_  |     ~~>   |
+|           |  / / / /  |   ~~~~>   |
+|   CLOUD   |   RAIN    |   WIND    |
++-----------+-----------+-----------+
+            |   *   *   |
+            |     *     |
+            |   *   *   |
+            |   SNOW    |
+            +-----------+
+            |  -------  |
+            |    -----  |
+            |  -------  |
+            |    FOG    |
+            +-----------+
+
+Roll once. The upper face is the forecast.
+
+The forecast applies only to the patch of table under the cube.
+If you want to know the weather somewhere else, move the cube there.
+
+For a change of season, turn it over by hand.
