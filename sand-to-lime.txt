@@ -1,0 +1,20 @@
+SAND TO LIME
+
+A four-letter walk, changing one letter at a time.
+Every stop must be an ordinary English word.
+
+I tried to get from SAND to LIME without taking more
+steps than necessary. Two routes turned up:
+
+    SAND     SAND
+    SANE     LAND
+    SINE     LANE
+    LINE     LAME
+    LIME     LIME
+
+Four changes each. The starting and ending words differ
+in all four positions, so fewer than four cannot work.
+Neither walk changes a position twice.
+
+The left path brushes past trigonometry; the right takes
+the lane. Both arrive at the same small green fruit.
